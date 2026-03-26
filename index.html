@@ -12,10 +12,14 @@
 <article class="sheet">
 
 <div class="topbar">
-<div class="topbar-dots">
-
-</div>
-<div class="topbar-url">cv://kuharuk.mariia/resume</div>
+  <div class="topbar-dots">
+    <div class="dot dot-r"></div>
+    <div class="dot dot-y"></div>
+    <div class="dot dot-g"></div>
+  </div>
+  <div class="topbar-url">cv://kuharuk.mariia/resume</div>
+  
+  <button id="themeToggle" class="theme-btn">🌙</button>
 </div>
 
 <header class="banner">
@@ -167,8 +171,38 @@ Open to internships and remote work
 
 </div>
 </section>
-
 </article>
+
+<aside class="side-comments card">
+  <section>
+    <h2>Коментарі роботодавців</h2>
+    <div id="comments"></div>
+  </section>
+
+  <section class="storage-section">
+    <h2 id="storageToggle" style="cursor:pointer; display: flex; justify-content: space-between;">
+      LocalStorage <span id="storageArrow">▼</span>
+    </h2>
+    <div id="storageContent" class="hidden"></div>
+  </section>
+</aside>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <span class="close-btn" id="closeModal">&times;</span>
+    <h2>Зворотній зв'язок</h2>
+
+    <form action="https://formspree.io/f/xgopeyne" method="POST">
+      <input type="text" name="name" placeholder="Ім’я" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Телефон">
+      <textarea name="message" placeholder="Ваше повідомлення"></textarea>
+      <button type="submit">Відправити</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
