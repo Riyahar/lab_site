@@ -17,11 +17,11 @@ themeToggleBtn.addEventListener("click", () => {
     updateThemeIcon();
 });
 
-
 //ПОПАП
 
 const modal = document.getElementById("modal");
 const closeModalBtn = document.getElementById("closeModal");
+const openModalBtn = document.getElementById("openModalBtn");
 
 setTimeout(() => {
     modal.classList.remove("hidden");
@@ -31,6 +31,9 @@ closeModalBtn.addEventListener("click", () => {
     modal.classList.add("hidden");
 });
 
+openModalBtn.addEventListener("click", () => {
+    modal.classList.remove("hidden");
+});
 
 //LOCALSTORAGE
 
@@ -80,3 +83,5 @@ fetch("https://jsonplaceholder.typicode.com/posts/11/comments")
         });
     })
     .catch(error => console.error("Помилка завантаження коментарів:", error));
+
+    

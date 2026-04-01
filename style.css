@@ -384,3 +384,25 @@ body.dark .contact-icons img {
   .banner { grid-template-columns: 90px 1fr; }
   .content { grid-template-columns: 1fr; }
 }
+
+.contact-btn {
+  background-color: var(--blue);
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-family: var(--font);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px; 
+  transition: background-color 0.3s ease, transform 0.1s;
+}
+
+.contact-btn:hover {
+  background-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+body.dark .contact-btn {
+  color: var(--card-bg); 
+}
